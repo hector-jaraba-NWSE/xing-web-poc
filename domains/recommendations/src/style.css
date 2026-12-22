@@ -1,0 +1,28 @@
+.recommendations {
+  padding: 0;
+  list-style: none;
+}
+.recommendations li + li {
+  border-top: 1px solid var(--line);
+}
+.recommendations a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 22px;
+  color: inherit;
+}
+.recommendations a:focus-visible {
+  outline-offset: -4px;
+}
+.recommendations .employer {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+}
+.recommendations small {
+  display: block;
+  font-weight: 450;
+  color: var(--muted);
+  font-size: 0.875rem;
+}

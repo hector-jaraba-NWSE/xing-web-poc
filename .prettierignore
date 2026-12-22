@@ -1,0 +1,9 @@
+**/.output/
+**/.tanstack/
+**/.turbo/
+**/.nitro/
+**/.vite/
+apps/web/src/routeTree.gen.ts
+test-results/
+playwright-report/
+bun.lock

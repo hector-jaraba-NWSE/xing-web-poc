@@ -1,0 +1,175 @@
+.meta,
+.meta span,
+.top,
+.search,
+.back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.search:focus-within {
+  outline: 3px solid #006cb1;
+  outline-offset: 3px;
+}
+.search {
+  margin-top: 24px;
+  padding: 0 18px;
+  height: 56px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #96aba9;
+  gap: 12px;
+  color: var(--green);
+}
+.search input {
+  font: inherit;
+  width: 100%;
+  border: none;
+  color: inherit;
+  background: none;
+  min-width: 0;
+}
+.search input:focus-visible {
+  outline: none;
+}
+.search input::placeholder,
+.meta,
+.go,
+.count {
+  color: var(--muted);
+}
+.count {
+  font-size: 0.94rem;
+  font-weight: 600;
+  margin: 26px 0 10px;
+}
+.list,
+.detail,
+.empty {
+  background: white;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  padding: 0;
+  box-shadow: 0 5px 16px #103c3810;
+}
+.list li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 22px;
+  padding: 26px 30px;
+}
+.list li + li {
+  border-top: 1px solid var(--line);
+}
+.list a {
+  color: inherit;
+}
+.list a:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+}
+.list li:hover a {
+  color: var(--green);
+}
+.list p {
+  margin: 4px 0 9px;
+}
+.meta {
+  color: var(--muted);
+  gap: 6px 12px;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+}
+.meta span {
+  gap: 4px;
+}
+.meta span + span:before {
+  content: '';
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #78918f;
+  margin-right: 8px;
+}
+.back {
+  width: fit-content;
+  margin-bottom: 20px;
+  min-height: 40px;
+}
+.back span {
+  font-size: 24px;
+}
+.detail,
+.empty {
+  padding: clamp(20px, 5vw, 46px);
+}
+.top {
+  gap: 16px;
+  font-size: 1.12rem;
+}
+.top button {
+  margin-left: auto;
+}
+.detail h1 {
+  margin: 26px 0 14px;
+}
+.detail h2 {
+  margin: 26px 0 10px;
+}
+.detail p,
+.detail ul {
+  line-height: 1.65;
+  max-width: 68ch;
+  color: #374f51;
+}
+.detail ul {
+  padding-left: 22px;
+}
+.detail li + li {
+  margin-top: 6px;
+}
+.detail li::marker {
+  color: var(--green);
+}
+.salary {
+  margin-top: 6px;
+  font-weight: 600;
+}
+.detail hr {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 26px 0;
+}
+.empty p {
+  margin: 8px 0 20px;
+}
+@media (max-width: 600px) {
+  .list li {
+    padding: 21px 16px;
+    gap: 12px;
+    align-items: start;
+    grid-template-columns: auto 1fr;
+  }
+  .top {
+    font-size: 1rem;
+    gap: 8px;
+  }
+  .top button {
+    padding: 10px 12px;
+    font-size: 0.92rem;
+  }
+  .go {
+    display: none;
+  }
+  .meta {
+    font-size: 0.83rem;
+    column-gap: 6px;
+  }
+  .meta span + span:before {
+    margin-right: 2px;
+  }
+}

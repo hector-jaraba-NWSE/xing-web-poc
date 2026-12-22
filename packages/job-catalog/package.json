@@ -1,0 +1,16 @@
+{
+  "name": "@xing/job-catalog",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/jobs.ts",
+    "./saved": "./src/saved.tsx",
+    "./employer": "./src/Employer.tsx"
+  },
+  "dependencies": {
+    "react": "19.3.1"
+  },
+  "scripts": {
+    "test": "bun test"
+  }
+}

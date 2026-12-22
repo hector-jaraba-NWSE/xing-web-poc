@@ -1,0 +1,3 @@
+[install]
+registry = "https://newwork.jfrog.io/artifactory/api/npm/nwse-packages-npm/"
+linker = "hoisted"

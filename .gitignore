@@ -1,0 +1,10 @@
+node_modules/
+.output/
+.turbo/
+.vite/
+.tanstack/
+.nitro/
+*.log
+apps/web/src/routeTree.gen.ts
+test-results/
+playwright-report/

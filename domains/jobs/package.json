@@ -1,0 +1,11 @@
+{
+  "name": "@xing/jobs",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tanstack/react-router": "1.171.0",
+    "@xing/job-catalog": "workspace:*",
+    "react": "19.3.1",
+    "@xing/recommendations": "workspace:*"
+  }
+}
